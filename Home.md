@@ -1,7 +1,7 @@
 # Cal Poly CSAI Wiki (currently under progress)
-`list to be revised`
+
 * About us
-* Calendar/Schedule (? not sure if thats possible on github)
+* [Meetings & Events Calendar](https://www.calpolycsai.com/)
 * Project Info
 * Meeting Resources
 * Mailing list (?)
