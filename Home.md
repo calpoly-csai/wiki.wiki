@@ -1,8 +1,10 @@
 # Cal Poly CSAI Wiki (currently under progress)
 
 * About us
-* [Meetings & Events Calendar](https://www.calpolycsai.com/)
+* Check out the [Cal Poly CSAI Website](https://www.calpolycsai.com/) for:
+ * Meetings & Events calendar
+ * Signing up to the mailing list
+ * Joining the slack
 * Project Info
 * Meeting Resources
-* Mailing list (?)
 * Contact us
