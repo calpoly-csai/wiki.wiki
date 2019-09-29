@@ -11,4 +11,4 @@
 * Contact us
   * [calpolycsai.com](calpolycsai.com)
   * [calpolycsai.slack.com](calpolycsai.slack.com)
-  * 
+  * csaicalpoly@gmail.com
