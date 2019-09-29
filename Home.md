@@ -8,7 +8,7 @@
 * Project Info
 * Meeting Resources
   * [Introduction to CSAI - slides](https://docs.google.com/presentation/d/1WgUJLcqPf2HwxeoAaZaCpyUTtrVWwVPRbvtkVkHzGN4/edit?usp=sharing)
-* Contact us
+* Contact us at:
   * [calpolycsai.com](https://calpolycsai.com)
   * [calpolycsai.slack.com](https://calpolycsai.slack.com)
   * csaicalpoly@gmail.com
