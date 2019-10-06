@@ -7,6 +7,8 @@
   * Mailing list sign up
 * Project Info
   * TODO: add link to page for NIMBUS project
+* Team Coding Standards
+  * TODO: add link to page for guidelines and standards
 * General Resources
   * [Introduction to CSAI - slides](https://docs.google.com/presentation/d/1WgUJLcqPf2HwxeoAaZaCpyUTtrVWwVPRbvtkVkHzGN4/edit?usp=sharing)
 * Contact us
