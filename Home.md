@@ -7,6 +7,7 @@
   * Mailing list sign up
 * Project Info
   * TODO: add link to page for NIMBUS project
+  * TODO: add slides to ppts
 * Team Coding Standards
   * TODO: add link to page for guidelines and standards
 * General Resources
