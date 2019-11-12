@@ -18,12 +18,60 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 - [ ] An internet connection
 
 ## Instructions
-### Step 1 - Create a Virtual Machine on GCP
+### Step 1 - Add your SSH Key to GCP
 > **Note:** If you already have an _Ubuntu 18.04_ server prepared, then you can skip this step.
+
+1. [**Go to** your GCP console][7]
+2. **Click** the hamburger icon on the top-left side
+3. **Scroll then hover** over _Compute Engine_
+4. **Choose** _Metadata_ from the dropdown menu
+5. **Click** _SSH Keys_ at the top
+6. **Click** _Edit_
+7. **Click** _Add item_ 
+8. **Paste** your SSH public key into the box provided
+
+> **_On macOS_** you can run **`pbcopy < ~/.ssh/id_rsa.pub`** in your terminal and your public key will be copied
+
+> **_On Linux/macOS_** you can run **`cat ~/.ssh/id_rsa.pub`** in your terminal and then CTRL+C the output
+
+> **_On Windows_** ... good luck fam. Actually, if you know how, [**please update this wiki**][8]
+
+9. **Notice** the text that appears on the left side of the public key textbox. That will be your `username` for the server. 
+
+> **_Example:_** `ssh username@IP_ADDRESS`
+
+### Step 2 - Setup a Firewall Rule for to Allow Traffic on the MySQL port with GCP
+> **!!!** This step is necessary if you want to connect to the database remotely
+
+10. [**Go to** your GCP console][7]
+11. **Click** the hamburger icon on the top-left side
+12. **Scroll then hover** over _VPC network_
+4. **Choose** _Firewall rules_ from the dropdown menu
+
+### Step 3 - Create a Virtual Machine on GCP
+
+13. [**Go to** your GCP console][7]
+14. **Click** the hamburger icon on the top-left side
+15. **Scroll then hover** over _Compute Engine_
+4. **Choose** _VM instances_ from the dropdown menu
+11. **Click** _Create instance_
+12. **Choose** the _Region_ closest to you 
+
+> `us-west2 (Los Angeles)` is closest to Cal Poly
+
+13. **Choose** a resonable _Machine Type_
+
+> `f1-micro (1 vCPU, 614 MB memory)` is cheap and ideal for testing or even a small scale production
+
+14. **Notice** that the _monthly estimate_ should be around $5 now with `f1-micro`
+
+15. **Choose** a _Boot Disk_ with and _**Ubuntu 18.04 LTS**_ image and a _Boot disk type_ of _**SSD persistent disk, 10 GB**_ 
 
 ### Step 2 - Install and Setup MySQL 5.7
 
 ### Step 3 - Install and Setup Python 3.6
+
+
 
 
 [//]: LINKS
@@ -33,3 +81,5 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 [4]: https://stackshare.io/mysql
 [5]: https://github.com/calpoly-csai/api/blob/master/sql/csai_nov_8_2019_create_script.sql
 [6]: https://cloud.google.com
+[7]: http://console.cloud.google.com/
+[8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Setup-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
