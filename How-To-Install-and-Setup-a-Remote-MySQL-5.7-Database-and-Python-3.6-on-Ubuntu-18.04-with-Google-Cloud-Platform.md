@@ -50,31 +50,41 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 14. **Click** _Create Firewall Rule_
 15. **Name it** `mysql-remote-access`
 > **_Optional description:_** _allow incoming traffic on port 3306 for a MySQL server_
-16. **Enter** `mysql-server` in the _Target tags_ textbox
-17. **Enter** `0.0.0.0/0` in the _Source IP ranges_ textbox
+16. **Type** `mysql-server` in the _Target tags_ textbox
+17. **Type** `0.0.0.0/0` in the _Source IP ranges_ textbox
 > _**Note:**_ this means "_allow all IP addresses_"
 18. **Check** `tcp` 
-19. **Enter** `3306` in the textbox next to `tcp`
+19. **Type** `3306` in the textbox next to `tcp`
 20. **Click** _Create_
 
 ### Step 3 - Create a Virtual Machine on GCP
 
-13. [**Go to** your GCP console][7]
-14. **Click** the hamburger icon on the top-left side
-15. **Scroll then hover** over _Compute Engine_
-4. **Choose** _VM instances_ from the dropdown menu
-11. **Click** _Create instance_
-12. **Choose** the _Region_ closest to you 
+21. [**Go to** your GCP console][7]
+22. **Click** the hamburger icon on the top-left side
+23. **Scroll then hover** over _Compute Engine_
+24. **Choose** _VM instances_ from the dropdown menu
+25. **Click** _Create instance_
+26. **Choose** the _Region_ closest to you 
 
 > `us-west2 (Los Angeles)` is closest to Cal Poly
 
-13. **Choose** a resonable _Machine Type_
+27. **Choose** a reasonable _Machine Type_
 
 > `f1-micro (1 vCPU, 614 MB memory)` is cheap and ideal for testing or even a small scale production
 
-14. **Notice** that the _monthly estimate_ should be around $5 now with `f1-micro`
+28. **Notice** that the _monthly estimate_ should be around $5 now with `f1-micro`
 
-15. **Choose** a _Boot Disk_ with and _**Ubuntu 18.04 LTS**_ image and a _Boot disk type_ of _**SSD persistent disk, 10 GB**_ 
+29. **Choose** a _Boot Disk_ with an _**Ubuntu 18.04 LTS**_ image and a _Boot disk type_ of _**SSD persistent disk, 10 GB**_ 
+
+30. **Check** `Allow HTTP traffic` and `Allow HTTPS traffic` under _Firewall_
+
+31. **Expand** The "_Management, security, disks, networking, sole tenancy_" section
+
+32. **Click** _Networking_
+
+33. **Type** `mysql-server` into the _Networking tags_ textbox
+
+34. **Click** _Create_
 
 ### Step 4 - Install and Setup MySQL 5.7
 
