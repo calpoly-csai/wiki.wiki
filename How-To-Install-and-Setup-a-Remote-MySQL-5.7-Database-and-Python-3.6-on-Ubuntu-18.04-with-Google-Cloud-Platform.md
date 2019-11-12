@@ -46,7 +46,16 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 10. [**Go to** your GCP console][7]
 11. **Click** the hamburger icon on the top-left side
 12. **Scroll then hover** over _VPC network_
-4. **Choose** _Firewall rules_ from the dropdown menu
+13. **Choose** _Firewall rules_ from the dropdown menu
+14. **Click** _Create Firewall Rule_
+15. **Name it** `mysql-remote-access`
+> **_Optional description:_** _allow incoming traffic on port 3306 for a MySQL server_
+16. **Enter** `mysql-server` in the _Target tags_ textbox
+17. **Enter** `0.0.0.0/0` in the _Source IP ranges_ textbox
+> _**Note:**_ this means "_allow all IP addresses_"
+18. **Check** `tcp` 
+19. **Enter** `3306` in the textbox next to `tcp`
+20. **Click** _Create_
 
 ### Step 3 - Create a Virtual Machine on GCP
 
