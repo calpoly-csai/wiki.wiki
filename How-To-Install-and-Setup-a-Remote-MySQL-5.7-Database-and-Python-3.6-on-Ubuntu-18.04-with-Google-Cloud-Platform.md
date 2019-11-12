@@ -19,7 +19,7 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 ## Instructions
 ### Step 1 - Add your SSH Key to GCP
-> **Note:** If you already have an _Ubuntu 18.04_ server prepared, then you can skip this step.
+> **Note:** If you already have an _Ubuntu 18.04_ server prepared, then you can skip to [step 4][9].
 
 1. [**Go to** your GCP console][7]
 2. **Click** the hamburger icon on the top-left side
@@ -76,9 +76,9 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 15. **Choose** a _Boot Disk_ with and _**Ubuntu 18.04 LTS**_ image and a _Boot disk type_ of _**SSD persistent disk, 10 GB**_ 
 
-### Step 2 - Install and Setup MySQL 5.7
+### Step 4 - Install and Setup MySQL 5.7
 
-### Step 3 - Install and Setup Python 3.6
+### Step 5 - Install and Setup Python 3.6
 
 
 
@@ -92,3 +92,4 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 [6]: https://cloud.google.com
 [7]: http://console.cloud.google.com/
 [8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Setup-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
+[9]: #step-4---install-and-setup-mysql-57
