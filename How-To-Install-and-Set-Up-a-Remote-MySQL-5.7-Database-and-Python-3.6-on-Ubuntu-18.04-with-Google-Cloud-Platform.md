@@ -101,5 +101,5 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 [5]: https://github.com/calpoly-csai/api/blob/master/sql/csai_nov_8_2019_create_script.sql
 [6]: https://cloud.google.com
 [7]: http://console.cloud.google.com/
-[8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Setup-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
-[9]: #step-4---install-and-setup-mysql-57
+[8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Set-Up-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
+[9]: #step-4---install-and-set-up-mysql-57
