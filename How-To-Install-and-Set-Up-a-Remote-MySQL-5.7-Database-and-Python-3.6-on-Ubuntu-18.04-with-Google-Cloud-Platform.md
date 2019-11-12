@@ -139,6 +139,33 @@ sudo apt-get -y install mysql-server
 sudo mysql_secure_installation
 ```
 
+5. Try to connect
+
+```bash
+sudo mysql -u root -p
+```
+
+And it should work as expected
+
+```mysql
+mysql> create database dev;
+Query OK, 1 row affected (0.00 sec)
+
+mysql> show databases;
++--------------------+
+| Database           |
++--------------------|
+| information_schema |
+| dev                |
+| mysql              |
+| performance_schema |
+| sys                |
+---------------------+
+5 rows in set (0.00 sec)
+
+mysql> exit
+Bye
+```
 
 
 
