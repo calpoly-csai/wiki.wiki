@@ -5,9 +5,9 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 3. MySQL's relational model of storing data allows it to represent the relations between relevant objects. [See the database schema][5]
     * (e.g., Dr. Khosmood's entry in the Professors table might have a relation to many entries in the Courses table and vice-versa. This is known as a _many-to-many_ relation.)
 
-**This tutorial will guide you through the steps to install and setup a MySQL 5.7 database on Ubuntu 18.04 and Python 3.6 with Google Cloud Platform (GCP).**
+**This tutorial will guide you through the steps to install and set up a MySQL 5.7 database on Ubuntu 18.04 and Python 3.6 with Google Cloud Platform (GCP).**
 
-> If the CSAI club chooses to use a different cloud infrastructure platform (e.g., AWS or even Cal Poly's servers), then many of the Ubuntu steps should still apply.
+> If, in the future, the CSAI club chooses to use a different cloud infrastructure platform (e.g., AWS or even Cal Poly's servers), then many of the Ubuntu steps should still apply.
  
 > Why Ubuntu? It's a popular Linux distribution with which many people are familiar. 
 
@@ -34,13 +34,13 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 > **_On Linux/macOS_** you can run **`cat ~/.ssh/id_rsa.pub`** in your terminal and then CTRL+C the output
 
-> **_On Windows_** ... good luck fam. Actually, if you know how, [**please update this wiki**][8]
+> **_On Windows_** ... good luck, fam. Honestly, if you know a good tip to place here then [**please update this wiki**][8]
 
 9. **Notice** the text that appears on the left side of the public key textbox. That will be your `username` for the server. 
 
 > **_Example:_** `ssh username@IP_ADDRESS`
 
-### Step 2 - Setup a Firewall Rule for to Allow Traffic on the MySQL port with GCP
+### Step 2 - Set up a Firewall Rule for to Allow Traffic on the MySQL port with GCP
 > **!!!** This step is necessary if you want to connect to the database remotely
 
 10. [**Go to** your GCP console][7]
@@ -86,9 +86,9 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 34. **Click** _Create_
 
-### Step 4 - Install and Setup MySQL 5.7
+### Step 4 - Install and Set Up MySQL 5.7
 
-### Step 5 - Install and Setup Python 3.6
+### Step 5 - Install and Set Up Python 3.6
 
 
 
