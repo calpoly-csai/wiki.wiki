@@ -1,5 +1,7 @@
 # Cal Poly CSAI Wiki (currently under progress)
 
+[**Link to Voice Assistant wiki**](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki)
+
 * About us
   * TODO: add blurb
 * Check out the [Cal Poly CSAI Website](https://www.calpolycsai.com/) for:
