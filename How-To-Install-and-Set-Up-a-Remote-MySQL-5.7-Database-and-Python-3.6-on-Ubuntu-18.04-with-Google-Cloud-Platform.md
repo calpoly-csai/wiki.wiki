@@ -129,6 +129,10 @@ sudo apt-get -y install mysql-server
 
 4. Set Up security on `mysql`.
 
+> **Say _yes_ to everything** when prompted
+
+> **Choose** _level 2_ for _STRONG_ password
+
 > **_Note:_** A strong password might look like `StrongPassword1234*` but choose something _stronger_
 
 ```bash
