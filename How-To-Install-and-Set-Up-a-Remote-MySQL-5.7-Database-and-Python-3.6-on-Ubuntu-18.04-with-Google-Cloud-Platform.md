@@ -88,10 +88,80 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 ### Step 4 - Install and Set Up MySQL 5.7
 
+1. Update
+```bash
+sudo apt-get update
+```
+
+2. Install `mysql`
+
+```bash
+sudo apt-get -y install mysql-server
+```
+
+> **_Note:_** the `-y` flag will say "_yes_" to all prompts
+
+3. Set Up security on `mysql`.
+
+```bash
+sudo mysql_secure_installation
+```
+
+> A strong password might look like `StrongPassword1234*` but choose something _stronger_
+
+
 ### Step 5 - Install and Set Up Python 3.6
 
+1. Install `Python` and `pip`
+```bash
+sudo apt -y install python3-pip
+```
 
+> **_Note:_** the `-y` flag will say "_yes_" to all prompts
 
+2. **Optionally** set up an alias for `pip` and `python` to the right commands
+```bash
+echo "" >> .bashrc
+echo "alias pip=\"pip3\"" >> .bashrc
+echo "" >> .bashrc
+echo "alias python=\"python3\"" >> .bashrc
+echo "" >> .bashrc
+source .bashrc
+```
+
+3. **Check** that you have the right version
+
+```bash
+$ python --version
+Python 3.6.8
+```
+
+```bash
+$ pip --version
+pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+```
+
+```bash
+pip install mysql-connector-python
+```
+
+```bash
+sudo apt-get -y install python3-venv
+```
+
+```bash
+git clone https://github.com/calpoly-csai/api.git
+```
+
+```bash
+cd api
+git checkout -b first-steps
+git pull origin first-steps
+
+./scripts/setup_venv.sh
+source venv/bin/activate
+./scripts/install_reqs.sh
+```
 
 [//]: LINKS
 [1]: https://github.com/calpoly-csai/CSAI_Voice_Assistant
