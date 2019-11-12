@@ -106,12 +106,20 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 ### Step 4 - Install and Set Up `MySQL 5.7`
 
-1. Update
+1. SSH into your server
+
+> **For GCP** Either use the below command or click _SSH_ in the VM isntances console page. 
+
+```bash
+ssh <username_from_public_key>@<External_IP_from_console_VM_instances>
+```
+
+2. Update
 ```bash
 sudo apt-get update
 ```
 
-2. Install `mysql`
+3. Install `mysql`
 
 > **_Note:_** the `-y` flag will say "_yes_" to all prompts
 
@@ -119,7 +127,7 @@ sudo apt-get update
 sudo apt-get -y install mysql-server
 ```
 
-3. Set Up security on `mysql`.
+4. Set Up security on `mysql`.
 
 > **_Note:_** A strong password might look like `StrongPassword1234*` but choose something _stronger_
 
