@@ -1,17 +1,17 @@
 ## Introduction
-The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus needs a reliable, scalable, and maintable system for storing and retreiving data. A relational database like MySQL is a good choice for NIMBUS because 
+The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus needs a reliable, scalable, and maintainable system for storing and retrieving data. A relational database like MySQL is a good choice for NIMBUS because 
 1. MySQL is taught to Cal Poly Computer Science students in [CSC 365][3]
-2. MySQL is reportedly [used by large software companies][4], which suggests it is reliable, scalable, and maintable
-3. MySQL's relational model of storing data allows it to represent the relations between relevent objects. [See the database schema][5]
-    * (e.g. Dr. Khosmood's entry in the Professors table might have a relation to many entries in the Courses table and vice-versa. This is known as a _many-to-many_ relation.)
+2. MySQL is reportedly [used by large software companies][4], which suggests it is reliable, scalable, and maintainable
+3. MySQL's relational model of storing data allows it to represent the relations between relevant objects. [See the database schema][5]
+    * (e.g., Dr. Khosmood's entry in the Professors table might have a relation to many entries in the Courses table and vice-versa. This is known as a _many-to-many_ relation.)
 
 **This tutorial will guide you through the steps to install and setup a MySQL 5.7 database on Ubuntu 18.04 and Python 3.6 with Google Cloud Platform (GCP).**
 
-> If the CSAI club chooses to use a different cloud infrastructure platform (e.g. AWS or even Cal Poly's servers) then many of the Ubuntu steps should still apply.
+> If the CSAI club chooses to use a different cloud infrastructure platform (e.g., AWS or even Cal Poly's servers), then many of the Ubuntu steps should still apply.
  
-> Why Ubuntu? It's a popular Linux distribution that many people are familiar with. 
+> Why Ubuntu? It's a popular Linux distribution with which many people are familiar. 
 
-> **Note:** that the Cal Poly Computer Science Lab (CSL) servers use CentOS so some terminal commands may differ in that case.
+> **Note:** that the Cal Poly Computer Science Lab (CSL) servers use CentOS, thus some terminal commands may differ in that case.
 
 ## Prerequisites
 - [ ] [A Google Cloud Platform (GCP) account][6] _and about $5 to spare_
@@ -19,7 +19,7 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 ## Instructions
 ### Step 1 - Create a Virtual Machine on GCP
-> **Note:** If you already have an _Ubuntu 18.04_ server setup then you can skip this step.
+> **Note:** If you already have an _Ubuntu 18.04_ server prepared, then you can skip this step.
 
 ### Step 2 - Install and Setup MySQL 5.7
 
