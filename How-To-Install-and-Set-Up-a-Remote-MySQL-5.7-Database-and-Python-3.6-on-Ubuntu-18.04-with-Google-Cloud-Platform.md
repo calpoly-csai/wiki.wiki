@@ -1,3 +1,6 @@
+
+
+
 ## Introduction
 The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus needs a reliable, scalable, and maintainable system for storing and retrieving data. A relational database like MySQL is a good choice for NIMBUS because 
 1. MySQL is taught to Cal Poly Computer Science students in [CSC 365][3]
@@ -5,21 +8,27 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 3. MySQL's relational model of storing data allows it to represent the relations between relevant objects. [See the database schema][5]
     * (e.g., Dr. Khosmood's entry in the Professors table might have a relation to many entries in the Courses table and vice-versa. This is known as a _many-to-many_ relation.)
 
-**This tutorial will guide you through the steps to install and set up a MySQL 5.7 database on Ubuntu 18.04 and Python 3.6 with Google Cloud Platform (GCP).**
+**This tutorial guides you through the steps to install and set up a MySQL 5.7 database on Ubuntu 18.04 and Python 3.6 with Google Cloud Platform (GCP).**
 
-> If, in the future, the CSAI club chooses to use a different cloud infrastructure platform (e.g., AWS or even Cal Poly's servers), then many of the Ubuntu steps should still apply.
+> If in the future, the CSAI club chooses to use a different cloud infrastructure platform (e.g., AWS or even Cal Poly's servers), then many of the Ubuntu steps should still apply.
  
-> Why Ubuntu? It's a popular Linux distribution with which many people are familiar. 
+> Why Ubuntu? Ubuntu is a widely used Linux distribution with which many people are familiar. 
 
 > **Note:** that the Cal Poly Computer Science Lab (CSL) servers use CentOS, thus some terminal commands may differ in that case.
+
+
+
 
 ## Prerequisites
 - [ ] [A Google Cloud Platform (GCP) account][6] _and about $5 to spare_
 - [ ] An internet connection
 
+
+
+
 ## Instructions
 ### Step 1 - Add your SSH Key to GCP
-> **Note:** If you already have an _Ubuntu 18.04_ server prepared, then you can skip to [step 4][9].
+> **Note:** If you already have an _Ubuntu 18.04_ server prepared, then you can skip to [Step 4][9].
 
 1. [**Go to** your GCP console][7]
 2. **Click** the hamburger icon on the top-left side
@@ -30,18 +39,21 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 7. **Click** _Add item_ 
 8. **Paste** your SSH public key into the box provided
 
-> **_On macOS_** you can run **`pbcopy < ~/.ssh/id_rsa.pub`** in your terminal and your public key will be copied
+> **_On macOS_** you can run **`pbcopy < ~/.ssh/id_rsa.pub`** in your terminal to copy your public key into your clipboard.
 
 > **_On Linux/macOS_** you can run **`cat ~/.ssh/id_rsa.pub`** in your terminal and then CTRL+C the output
 
-> **_On Windows_** ... good luck, fam. Honestly, if you know a good tip to place here then [**please update this wiki**][8]
+> **_On Windows_** ... good luck, fam. Honestly, if you know a good tip to place here, then [**please update this wiki**][8]
 
 9. **Notice** the text that appears on the left side of the public key textbox. That will be your `username` for the server. 
 
 > **_Example:_** `ssh username@IP_ADDRESS`
 
-### Step 2 - Set up a Firewall Rule for to Allow Traffic on the MySQL port with GCP
-> **!!!** This step is necessary if you want to connect to the database remotely
+
+
+
+### Step 2 - Set Up a Firewall Rule to Allow Traffic on the MySQL Port With GCP
+> **Important:** This step is necessary if you want to connect to the database remotely
 
 10. [**Go to** your GCP console][7]
 11. **Click** the hamburger icon on the top-left side
@@ -56,6 +68,9 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 18. **Check** `tcp` 
 19. **Type** `3306` in the textbox next to `tcp`
 20. **Click** _Create_
+
+
+
 
 ### Step 3 - Create a Virtual Machine on GCP
 
@@ -86,7 +101,10 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 34. **Click** _Create_
 
-### Step 4 - Install and Set Up MySQL 5.7
+
+
+
+### Step 4 - Install and Set Up `MySQL 5.7`
 
 1. Update
 ```bash
@@ -95,29 +113,32 @@ sudo apt-get update
 
 2. Install `mysql`
 
+> **_Note:_** the `-y` flag will say "_yes_" to all prompts
+
 ```bash
 sudo apt-get -y install mysql-server
 ```
 
-> **_Note:_** the `-y` flag will say "_yes_" to all prompts
-
 3. Set Up security on `mysql`.
+
+> **_Note:_** A strong password might look like `StrongPassword1234*` but choose something _stronger_
 
 ```bash
 sudo mysql_secure_installation
 ```
 
-> A strong password might look like `StrongPassword1234*` but choose something _stronger_
 
 
-### Step 5 - Install and Set Up Python 3.6
 
-1. Install `Python` and `pip`
+### Step 5 - Install and Set Up `Python 3.6` and `pip3`
+
+1. Install `pip3`
+
+> **_Note:_** the `-y` flag will say "_yes_" to all prompts
+
 ```bash
 sudo apt -y install python3-pip
 ```
-
-> **_Note:_** the `-y` flag will say "_yes_" to all prompts
 
 2. **Optionally** set up an alias for `pip` and `python` to the right commands
 ```bash
@@ -141,27 +162,17 @@ $ pip --version
 pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
 ```
 
-```bash
-pip install mysql-connector-python
-```
-
+4. **Optionally** install `python3-venv`
 ```bash
 sudo apt-get -y install python3-venv
 ```
 
-```bash
-git clone https://github.com/calpoly-csai/api.git
-```
 
-```bash
-cd api
-git checkout -b first-steps
-git pull origin first-steps
+## Conclusion
 
-./scripts/setup_venv.sh
-source venv/bin/activate
-./scripts/install_reqs.sh
-```
+Now you have everything you need to [**develop or deploy the CSAI Voice Assistant backend**][10]. 
+
+Happy hacking 😄 
 
 [//]: LINKS
 [1]: https://github.com/calpoly-csai/CSAI_Voice_Assistant
@@ -173,3 +184,4 @@ source venv/bin/activate
 [7]: http://console.cloud.google.com/
 [8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Set-Up-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
 [9]: #step-4---install-and-set-up-mysql-57
+[10]: https://github.com/calpoly-csai/api
