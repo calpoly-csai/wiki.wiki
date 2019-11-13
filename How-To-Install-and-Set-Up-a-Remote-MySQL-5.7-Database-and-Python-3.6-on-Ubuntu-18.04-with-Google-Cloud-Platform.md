@@ -139,7 +139,7 @@ sudo apt-get -y install mysql-server
 sudo mysql_secure_installation
 ```
 
-5. Try to connect
+5. Try to connect **locally**
 
 ```bash
 sudo mysql -u root -p
@@ -169,7 +169,14 @@ Bye
 
 
 
-### Step 5 - Install and Set Up `Python 3.6` and `pip3`
+
+### Step 5 - Edit `MySQL` configurations to allow remote access
+
+1. sudo vim /etc/mysql/mysql.conf.d/mysqld.cnf
+
+
+
+### Step 6 - Install and Set Up `Python 3.6` and `pip3`
 
 1. Install `pip3`
 
