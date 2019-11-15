@@ -19,9 +19,19 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 
 
+***
+
+
+
+
 ## Prerequisites
 - [ ] [A Google Cloud Platform (GCP) account][6] _and about $5 to spare_
 - [ ] An internet connection
+
+
+
+
+***
 
 
 
@@ -52,6 +62,11 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 
 
+***
+
+
+
+
 ### Step 2 - Set Up a Firewall Rule to Allow Traffic on the MySQL Port With GCP
 > **Important:** This step is necessary if you want to connect to the database remotely
 
@@ -68,6 +83,11 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 18. **Check** `tcp` 
 19. **Type** `3306` in the textbox next to `tcp`
 20. **Click** _Create_
+
+
+
+
+***
 
 
 
@@ -104,22 +124,27 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 
 
+***
+
+
+
+
 ### Step 4 - Install and Set Up `MySQL 5.7`
 
-1. SSH into your server
+1. **SSH** into your server
 
-> **For GCP** Either use the below command or click _SSH_ in the VM isntances console page. 
+> **For GCP** Either use the below command or click _SSH_ in the VM instances console page. 
 
 ```bash
 ssh <username_from_public_key>@<External_IP_from_console_VM_instances>
 ```
 
-2. Update
+2. **Update**, as always before installing packages
 ```bash
 sudo apt-get update
 ```
 
-3. Install `mysql`
+3. **Install** `mysql`
 
 > **_Note:_** the `-y` flag will say "_yes_" to all prompts
 
@@ -127,7 +152,7 @@ sudo apt-get update
 sudo apt-get -y install mysql-server
 ```
 
-4. Set Up security on `mysql`.
+4. **Set Up** security on `mysql`.
 
 > **Say _yes_ to everything** when prompted
 
@@ -139,7 +164,7 @@ sudo apt-get -y install mysql-server
 sudo mysql_secure_installation
 ```
 
-5. Try to connect **locally**
+5. Try to **_connect locally_**
 
 ```bash
 sudo mysql -u root -p
@@ -169,10 +194,15 @@ Bye
 
 
 
+***
+
+
+
+
 
 ### Step 5 - Edit `MySQL` configurations to allow remote access
 
-1. Edit the configuration file
+1. **Edit** the configuration file
 
 ```bash
 sudo vim /etc/mysql/mysql.conf.d/mysqld.cnf
@@ -192,14 +222,14 @@ sudo vim /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
 
 
-2. Restart the MySQL service
+2. **Restart** the MySQL service
 
 ```bash
 sudo systemctl restart mysql
 ```
 
 
-3. Create a `newuser` with permission to access remotely
+3. **Create** a `newuser` with _permission_ to _access remotely_
 
 > **_Note:_** You can discover your `<PUBLIC_IP>` by [Googling "what's my IP?"][11]
 
@@ -207,7 +237,7 @@ sudo systemctl restart mysql
 CREATE USER 'newuser'@'<PUBLIC_IP>' IDENTIFIED BY 'StrongPassword1234*';
 ```
 
-4. Grant full freedom to `newuser`
+4. **Grant** _full freedom_ to `newuser`
 
 ```bash
 GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'<PUBLIC_IP>';
@@ -222,7 +252,7 @@ mysql -u user -h <DATABASE_SERVER_IP> -p
 
 ### Step 6 - Install and Set Up `Python 3.6` and `pip3`
 
-1. Install `pip3`
+1. **Install** `pip3`
 
 > **_Note:_** the `-y` flag will say "_yes_" to all prompts
 
