@@ -233,8 +233,10 @@ sudo systemctl restart mysql
 
 > **_Note:_** You can discover your `<PUBLIC_IP>` by [Googling "what's my IP?"][11]
 
+> **_Note:_** A strong password might look like `StrongPassword1234*` but choose something _stronger_
+
 ```bash
-CREATE USER 'newuser'@'<PUBLIC_IP>' IDENTIFIED BY 'StrongPassword1234*';
+CREATE USER 'newuser'@'<PUBLIC_IP>' IDENTIFIED BY '<STRONG_PASSWORD>';
 ```
 
 4. **Grant** _full freedom_ to `newuser`
