@@ -174,7 +174,7 @@ Bye
 
 1. Edit the configuration file
 
-```
+```bash
 sudo vim /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
 
@@ -192,6 +192,32 @@ sudo vim /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
 
 
+2. Restart the MySQL service
+
+```bash
+sudo systemctl restart mysql
+```
+
+
+3. Create a `newuser` with permission to access remotely
+
+> **_Note:_** You can discover your `<PUBLIC_IP>` by [Googling "what's my IP?"][11]
+
+```bash
+CREATE USER 'newuser'@'<PUBLIC_IP>' IDENTIFIED BY 'StrongPassword1234*';
+```
+
+4. Grant full freedom to `newuser`
+
+```bash
+GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'<PUBLIC_IP>';
+```
+
+5. Try to **connect from your local machine**
+
+```bash
+mysql -u user -h <DATABASE_SERVER_IP> -p
+```
 
 
 ### Step 6 - Install and Set Up `Python 3.6` and `pip3`
@@ -249,3 +275,4 @@ Happy hacking 😄
 [8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Set-Up-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
 [9]: #step-4---install-and-set-up-mysql-57
 [10]: https://github.com/calpoly-csai/api
+[11]: https://lmgtfy.com/?q=what+is+my+ip
