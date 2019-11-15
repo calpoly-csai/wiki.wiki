@@ -12,6 +12,7 @@
 
 ## General Resources
 * [Introduction to CSAI - slides](https://docs.google.com/presentation/d/1WgUJLcqPf2HwxeoAaZaCpyUTtrVWwVPRbvtkVkHzGN4/edit?usp=sharing)
+* [New to coding? We recommend CodeAcademy](https://www.codecademy.com/)
 
 ## Contact Us
 * Preferred method of communication is our slack: [calpolycsai.slack.com](https://calpolycsai.slack.com) but we are also reachable via our email, csaicalpoly@gmail.com
