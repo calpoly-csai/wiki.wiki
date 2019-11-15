@@ -14,6 +14,4 @@
 * [Introduction to CSAI - slides](https://docs.google.com/presentation/d/1WgUJLcqPf2HwxeoAaZaCpyUTtrVWwVPRbvtkVkHzGN4/edit?usp=sharing)
 
 ## Contact Us
-* [calpolycsai.slack.com](https://calpolycsai.slack.com)
-* csaicalpoly@gmail.com
-
+* Preferred method of communication is our slack: [calpolycsai.slack.com](https://calpolycsai.slack.com) but we are also reachable via our email, csaicalpoly@gmail.com
