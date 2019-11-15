@@ -180,18 +180,16 @@ sudo vim /etc/mysql/mysql.conf.d/mysqld.cnf
 
 **Find the line that looks like:**
 
+[](https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file)
+
 ```diff
 - bind-address = 127.0.0.1
-+ text in green
-! text in orange
-# text in gray
 ```
-<div>
-
-</div>
 
 **Change that to:**
-bind-address = 0.0.0.0
+```diff
++ bind-address = 0.0.0.0
+```
 
 
 
@@ -251,8 +249,3 @@ Happy hacking 😄
 [8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Set-Up-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
 [9]: #step-4---install-and-set-up-mysql-57
 [10]: https://github.com/calpoly-csai/api
-
-
-[//]: other comments
-[//]: other comments
-[//]: https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file
