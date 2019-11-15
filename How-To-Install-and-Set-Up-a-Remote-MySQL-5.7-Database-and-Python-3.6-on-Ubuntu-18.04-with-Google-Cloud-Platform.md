@@ -228,24 +228,31 @@ sudo vim /etc/mysql/mysql.conf.d/mysqld.cnf
 sudo systemctl restart mysql
 ```
 
+3. **Connect** to mysql again
 
-3. **Create** a `newuser` with _permission_ to _access remotely_
+
+```bash
+sudo mysql -u root -p
+```
+
+
+4. **Create** a `newuser` with _permission_ to _access remotely_
 
 > **_Note:_** You can discover your `<PUBLIC_IP>` by [Googling "what's my IP?"][11]
 
 > **_Note:_** A strong password might look like `StrongPassword1234*` but choose something _stronger_
 
-```bash
+```mysql
 CREATE USER 'newuser'@'<PUBLIC_IP>' IDENTIFIED BY '<STRONG_PASSWORD>';
 ```
 
-4. **Grant** _full freedom_ to `newuser`
+5. **Grant** _full freedom_ to `newuser`
 
-```bash
+```mysql
 GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'<PUBLIC_IP>';
 ```
 
-5. Try to **connect from your local machine**
+6. Try to **connect from your local machine**
 
 ```bash
 mysql -u user -h <DATABASE_SERVER_IP> -p
