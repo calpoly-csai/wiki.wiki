@@ -1,4 +1,7 @@
+Author: [@mfekadu]
 
+
+***
 
 
 ## Introduction
@@ -314,4 +317,5 @@ Happy hacking 😄
 [8]: https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Set-Up-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform/_edit
 [9]: #step-4---install-and-set-up-mysql-57
 [10]: https://github.com/calpoly-csai/api
-[11]: https://lmgtfy.com/?q=what+is+my+ip
+[11]: https://www.google.com/search?q=what+is+my+ip
+[@mfekadu]: https://github.com/mfekadu
