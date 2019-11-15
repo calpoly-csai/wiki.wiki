@@ -5,7 +5,7 @@
   * Mailing list sign up
 * Project Info
   * [Nimbus Wiki](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki)
-  * TODO: add slides to ppts
+  * []
 * Team Coding Standards
   * [Coding Standards and Guidelines](https://github.com/calpoly-csai/wiki/wiki/Team-Coding-Style-and-Guidelines)
 * General Resources
