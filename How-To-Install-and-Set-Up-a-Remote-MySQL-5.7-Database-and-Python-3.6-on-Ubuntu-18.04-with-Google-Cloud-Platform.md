@@ -262,6 +262,13 @@ mysql -u user -h <DATABASE_SERVER_IP> -p
 ```
 
 
+
+
+***
+
+
+
+
 ### Step 6 - Install and Set Up `Python 3.6` and `pip3`
 
 1. **Install** `pip3`
@@ -298,6 +305,13 @@ pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
 ```bash
 sudo apt-get -y install python3-venv
 ```
+
+
+
+
+***
+
+
 
 
 ## Conclusion
