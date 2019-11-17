@@ -19,6 +19,7 @@
     * If you don't want to enroll, the videos can be found [here](https://www.youtube.com/watch?v=PPLop4L2eGk&list=PLLssT5z_DsK-h9vYZkQkYNWcItqhlRJLN)
   * Udacity's [Intro to ML course](https://www.udacity.com/course/intro-to-machine-learning--ud120)
   * Apple's [article on Siri](https://machinelearning.apple.com/2017/10/01/hey-siri.html)
+* If you're trying to get started with Android development, check out [this tutorial](https://codelabs.developers.google.com/codelabs/build-your-first-android-app-kotlin/) from Google
 
 ## Contact Us
 * Preferred method of communication is our slack: [calpolycsai.slack.com](https://calpolycsai.slack.com) but we are also reachable via our email, csaicalpoly@gmail.com
