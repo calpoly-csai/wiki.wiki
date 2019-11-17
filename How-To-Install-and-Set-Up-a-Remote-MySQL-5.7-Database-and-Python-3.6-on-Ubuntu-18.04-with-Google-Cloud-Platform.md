@@ -243,6 +243,8 @@ sudo mysql -u root -p
 
 > **_Note:_** You can discover your `<PUBLIC_IP>` by [Googling "what's my IP?"][11]
 
+> _Optionally_ if you're feeling really daring with your security [try the `%` wildcard in place of `<PUBLIC_IP>`][12]
+
 > **_Note:_** A strong password might look like `StrongPassword1234*` but choose something _stronger_
 
 ```mysql
@@ -333,3 +335,4 @@ Happy hacking 😄
 [10]: https://github.com/calpoly-csai/api
 [11]: https://www.google.com/search?q=what+is+my+ip
 [@mfekadu]: https://github.com/mfekadu
+[12]: https://stackoverflow.com/questions/8348506/grant-remote-access-of-mysql-database-from-any-ip-address
