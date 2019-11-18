@@ -71,7 +71,7 @@ The [NIMBUS Voice Assistant][1] is a [_data-intensive application_][2] and thus 
 
 
 ### Step 2 - Set Up a Firewall Rule to Allow Traffic on the MySQL Port With GCP
-> **Important:** This step is necessary if you want to connect to the database remotely
+> **_Important_:** This step is necessary if you want to connect to the database remotely
 
 10. [**Go to** your GCP console][7]
 11. **Click** the hamburger icon on the top-left side
@@ -253,6 +253,8 @@ CREATE USER 'newuser'@'<PUBLIC_IP>' IDENTIFIED BY '<STRONG_PASSWORD>';
 
 5. **Grant** _full freedom_ to `newuser`
 
+> **_`Important`:_** [Read this article][13] and [read the MySQL docs][14] for more details on `GRANT` and the related _security risks_ of the following command. 
+
 ```mysql
 GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'<PUBLIC_IP>';
 ```
@@ -260,7 +262,7 @@ GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'<PUBLIC_IP>';
 6. Try to **connect from your local machine**
 
 ```bash
-mysql -u user -h <DATABASE_SERVER_IP> -p
+mysql -u newuser -h <DATABASE_SERVER_IP> -p
 ```
 
 
@@ -336,3 +338,5 @@ Happy hacking 😄
 [11]: https://www.google.com/search?q=what+is+my+ip
 [@mfekadu]: https://github.com/mfekadu
 [12]: https://stackoverflow.com/questions/8348506/grant-remote-access-of-mysql-database-from-any-ip-address
+[13]: https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql
+[14]: https://dev.mysql.com/doc/refman/5.7/en/grant.html
